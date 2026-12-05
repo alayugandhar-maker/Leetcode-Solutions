@@ -14,6 +14,7 @@ Python solutions to LeetCode problems for practicing DSA and problem solving.
 | [0035-search-insert-position](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/0035-search-insert-position/) | Easy |
 | [0039-combination-sum](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/0039-combination-sum/) | Medium |
 | [0041-first-missing-positive](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/0041-first-missing-positive/) | Hard |
+| [0045-jump-game-ii](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/0045-jump-game-ii/) | Medium |
 | [0046-permutations](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/0046-permutations/) | Medium |
 | [0051-n-queens](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/0051-n-queens/) | Hard |
 | [0055-jump-game](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/0055-jump-game/) | Medium |
@@ -325,6 +326,7 @@ Python solutions to LeetCode problems for practicing DSA and problem solving.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0022-generate-parentheses](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/0022-generate-parentheses/) | Medium |
+| [0045-jump-game-ii](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/0045-jump-game-ii/) | Medium |
 | [0055-jump-game](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/0055-jump-game/) | Medium |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
 | [0392-is-subsequence](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/0392-is-subsequence/) | Easy |
@@ -448,6 +450,7 @@ Python solutions to LeetCode problems for practicing DSA and problem solving.
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0045-jump-game-ii](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/0045-jump-game-ii/) | Medium |
 | [0055-jump-game](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/0055-jump-game/) | Medium |
 | [0455-assign-cookies](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/0455-assign-cookies/) | Easy |
 | [0860-lemonade-change](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/0860-lemonade-change/) | Easy |
