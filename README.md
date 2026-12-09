@@ -96,6 +96,7 @@ Python solutions to LeetCode problems for practicing DSA and problem solving.
 | [2447-number-of-subarrays-with-gcd-equal-to-k](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/2447-number-of-subarrays-with-gcd-equal-to-k/) | Medium |
 | [2460-apply-operations-to-an-array](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/2460-apply-operations-to-an-array/) | Easy |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/2461-maximum-sum-of-distinct-subarrays-with-length-k/) | Medium |
+| [2470-number-of-subarrays-with-lcm-equal-to-k](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/2470-number-of-subarrays-with-lcm-equal-to-k/) | Medium |
 | [2475-number-of-unequal-triplets-in-array](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/2475-number-of-unequal-triplets-in-array/) | Easy |
 | [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/2529-maximum-count-of-positive-integer-and-negative-integer/) | Easy |
 | [2540-minimum-common-value](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/2540-minimum-common-value/) | Easy |
@@ -202,6 +203,7 @@ Python solutions to LeetCode problems for practicing DSA and problem solving.
 | [1925-count-square-sum-triples](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/1925-count-square-sum-triples/) | Easy |
 | [2396-strictly-palindromic-number](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/2396-strictly-palindromic-number/) | Medium |
 | [2447-number-of-subarrays-with-gcd-equal-to-k](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/2447-number-of-subarrays-with-gcd-equal-to-k/) | Medium |
+| [2470-number-of-subarrays-with-lcm-equal-to-k](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/2470-number-of-subarrays-with-lcm-equal-to-k/) | Medium |
 | [2843-count-symmetric-integers](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/2843-count-symmetric-integers/) | Easy |
 | [2965-find-missing-and-repeated-values](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/2965-find-missing-and-repeated-values/) | Easy |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/3550-smallest-index-with-digit-sum-equal-to-index/) | Easy |
@@ -228,6 +230,7 @@ Python solutions to LeetCode problems for practicing DSA and problem solving.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2447-number-of-subarrays-with-gcd-equal-to-k](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/2447-number-of-subarrays-with-gcd-equal-to-k/) | Medium |
+| [2470-number-of-subarrays-with-lcm-equal-to-k](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/2470-number-of-subarrays-with-lcm-equal-to-k/) | Medium |
 | [3618-split-array-by-prime-indices](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/3618-split-array-by-prime-indices/) | Medium |
 | [4010-maximize-pair-strength-using-gcd](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/4010-maximize-pair-strength-using-gcd/) | Easy |
 ## Prefix Sum
