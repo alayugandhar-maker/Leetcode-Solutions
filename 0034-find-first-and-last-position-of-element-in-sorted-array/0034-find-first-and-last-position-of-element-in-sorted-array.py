@@ -5,7 +5,7 @@ class Solution:
         lb=lowerbound(nums,low,high,target,n)
         if lb==n or nums[lb]!=target:
             return [-1,-1]
-        return [lb,upperbound(nums,low,high,target,n)-1]
+        return [lb,upperbound(nums,low,high,target,n)]
 
 def lowerbound(nums,low,high,target,n):
     #ans=n
@@ -26,7 +26,7 @@ def upperbound(nums,low,high,target,n):
             high=mid-1
         else:
             low=mid+1
-    return high+1
+    return high
 
         
         
