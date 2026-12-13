@@ -139,6 +139,7 @@ Python solutions to LeetCode problems for practicing DSA and problem solving.
 | [3712-sum-of-elements-with-frequency-divisible-by-k](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/3712-sum-of-elements-with-frequency-divisible-by-k/) | Easy |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/3736-minimum-moves-to-equal-array-elements-iii/) | Easy |
+| [3745-maximize-expression-of-three-elements](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/3745-maximize-expression-of-three-elements/) | Easy |
 | [3774-absolute-difference-between-maximum-and-minimum-k-elements](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/3774-absolute-difference-between-maximum-and-minimum-k-elements/) | Easy |
 | [3895-count-digit-appearances](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/3895-count-digit-appearances/) | Medium |
 | [3898-find-the-degree-of-each-vertex](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/3898-find-the-degree-of-each-vertex/) | Easy |
@@ -237,6 +238,7 @@ Python solutions to LeetCode problems for practicing DSA and problem solving.
 | [2843-count-symmetric-integers](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/2843-count-symmetric-integers/) | Easy |
 | [2951-find-the-peaks](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/2951-find-the-peaks/) | Easy |
 | [3483-unique-3-digit-even-numbers](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/3483-unique-3-digit-even-numbers/) | Easy |
+| [3745-maximize-expression-of-three-elements](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/3745-maximize-expression-of-three-elements/) | Easy |
 | [4010-maximize-pair-strength-using-gcd](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/4010-maximize-pair-strength-using-gcd/) | Easy |
 ## Number Theory
 | Problem Name | Difficulty |
@@ -379,6 +381,7 @@ Python solutions to LeetCode problems for practicing DSA and problem solving.
 | [3467-transform-array-by-parity](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/3467-transform-array-by-parity/) | Easy |
 | [3684-maximize-sum-of-at-most-k-distinct-elements](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/3684-maximize-sum-of-at-most-k-distinct-elements/) | Easy |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
+| [3745-maximize-expression-of-three-elements](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/3745-maximize-expression-of-three-elements/) | Easy |
 | [3774-absolute-difference-between-maximum-and-minimum-k-elements](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/3774-absolute-difference-between-maximum-and-minimum-k-elements/) | Easy |
 ## Counting Sort
 | Problem Name | Difficulty |
@@ -493,6 +496,7 @@ Python solutions to LeetCode problems for practicing DSA and problem solving.
 | [3074-apple-redistribution-into-boxes](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/3074-apple-redistribution-into-boxes/) | Easy |
 | [3684-maximize-sum-of-at-most-k-distinct-elements](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/3684-maximize-sum-of-at-most-k-distinct-elements/) | Easy |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
+| [3745-maximize-expression-of-three-elements](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/3745-maximize-expression-of-three-elements/) | Easy |
 ## Database
 | Problem Name | Difficulty |
 | ------- | ------- |
