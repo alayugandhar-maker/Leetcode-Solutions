@@ -513,6 +513,7 @@ Python solutions to LeetCode problems for practicing DSA and problem solving.
 | ------- | ------- |
 | [0175-combine-two-tables](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/0175-combine-two-tables/) | Easy |
 | [0181-employees-earning-more-than-their-managers](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/0181-employees-earning-more-than-their-managers/) | Easy |
+| [0577-employee-bonus](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/0577-employee-bonus/) | Easy |
 | [1068-product-sales-analysis-i](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/1068-product-sales-analysis-i/) | Easy |
 | [1148-article-views-i](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/1148-article-views-i/) | Easy |
 | [1789-primary-department-for-each-employee](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/1789-primary-department-for-each-employee/) | Easy |
