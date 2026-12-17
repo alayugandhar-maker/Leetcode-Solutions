@@ -1,6 +1,6 @@
 class Solution:
     def splitArray(self, nums: list[int], k: int) -> int:
-        low,high=1,sum(nums)
+        low,high=max(nums),sum(nums)
         ans=0
         while low<=high:
             mid=(low+high)//2
