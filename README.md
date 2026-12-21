@@ -104,6 +104,7 @@ Python solutions to LeetCode problems for practicing DSA and problem solving.
 | [2367-number-of-arithmetic-triplets](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/2367-number-of-arithmetic-triplets/) | Easy |
 | [2418-sort-the-people](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/2418-sort-the-people/) | Easy |
 | [2433-find-the-original-array-of-prefix-xor](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/2433-find-the-original-array-of-prefix-xor/) | Medium |
+| [2442-count-number-of-distinct-integers-after-reverse-operations](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/2442-count-number-of-distinct-integers-after-reverse-operations/) | Medium |
 | [2447-number-of-subarrays-with-gcd-equal-to-k](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/2447-number-of-subarrays-with-gcd-equal-to-k/) | Medium |
 | [2460-apply-operations-to-an-array](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/2460-apply-operations-to-an-array/) | Easy |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/2461-maximum-sum-of-distinct-subarrays-with-length-k/) | Medium |
@@ -192,6 +193,7 @@ Python solutions to LeetCode problems for practicing DSA and problem solving.
 | [2351-first-letter-to-appear-twice](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/2351-first-letter-to-appear-twice/) | Easy |
 | [2367-number-of-arithmetic-triplets](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/2367-number-of-arithmetic-triplets/) | Easy |
 | [2418-sort-the-people](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/2418-sort-the-people/) | Easy |
+| [2442-count-number-of-distinct-integers-after-reverse-operations](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/2442-count-number-of-distinct-integers-after-reverse-operations/) | Medium |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/2461-maximum-sum-of-distinct-subarrays-with-length-k/) | Medium |
 | [2475-number-of-unequal-triplets-in-array](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/2475-number-of-unequal-triplets-in-array/) | Easy |
 | [2540-minimum-common-value](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/2540-minimum-common-value/) | Easy |
@@ -224,6 +226,7 @@ Python solutions to LeetCode problems for practicing DSA and problem solving.
 | [1812-determine-color-of-a-chessboard-square](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/1812-determine-color-of-a-chessboard-square/) | Easy |
 | [1925-count-square-sum-triples](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/1925-count-square-sum-triples/) | Easy |
 | [2396-strictly-palindromic-number](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/2396-strictly-palindromic-number/) | Medium |
+| [2442-count-number-of-distinct-integers-after-reverse-operations](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/2442-count-number-of-distinct-integers-after-reverse-operations/) | Medium |
 | [2447-number-of-subarrays-with-gcd-equal-to-k](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/2447-number-of-subarrays-with-gcd-equal-to-k/) | Medium |
 | [2470-number-of-subarrays-with-lcm-equal-to-k](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/2470-number-of-subarrays-with-lcm-equal-to-k/) | Medium |
 | [2843-count-symmetric-integers](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/2843-count-symmetric-integers/) | Easy |
@@ -426,6 +429,7 @@ Python solutions to LeetCode problems for practicing DSA and problem solving.
 | [2085-count-common-words-with-one-occurrence](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/2085-count-common-words-with-one-occurrence/) | Easy |
 | [2283-check-if-number-has-equal-digit-count-and-digit-value](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/2283-check-if-number-has-equal-digit-count-and-digit-value/) | Easy |
 | [2351-first-letter-to-appear-twice](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/2351-first-letter-to-appear-twice/) | Easy |
+| [2442-count-number-of-distinct-integers-after-reverse-operations](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/2442-count-number-of-distinct-integers-after-reverse-operations/) | Medium |
 | [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/2529-maximum-count-of-positive-integer-and-negative-integer/) | Easy |
 | [2586-count-the-number-of-vowel-strings-in-range](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/2586-count-the-number-of-vowel-strings-in-range/) | Easy |
 | [3005-count-elements-with-maximum-frequency](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/3005-count-elements-with-maximum-frequency/) | Easy |
