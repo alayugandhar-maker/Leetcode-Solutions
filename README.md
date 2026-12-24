@@ -225,6 +225,7 @@ Python solutions to LeetCode problems for practicing DSA and problem solving.
 | [0009-palindrome-number](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/0009-palindrome-number/) | Easy |
 | [0069-sqrtx](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/0069-sqrtx/) | Easy |
 | [0089-gray-code](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/0089-gray-code/) | Medium |
+| [0319-bulb-switcher](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/0319-bulb-switcher/) | Medium |
 | [0633-sum-of-square-numbers](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/0633-sum-of-square-numbers/) | Medium |
 | [1248-count-number-of-nice-subarrays](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/1248-count-number-of-nice-subarrays/) | Medium |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/1295-find-numbers-with-even-number-of-digits/) | Easy |
@@ -612,6 +613,7 @@ Python solutions to LeetCode problems for practicing DSA and problem solving.
 ## Brainteaser
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0319-bulb-switcher](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/0319-bulb-switcher/) | Medium |
 | [2396-strictly-palindromic-number](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/2396-strictly-palindromic-number/) | Medium |
 ## Stack
 | Problem Name | Difficulty |
