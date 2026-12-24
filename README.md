@@ -102,6 +102,7 @@ Python solutions to LeetCode problems for practicing DSA and problem solving.
 | [2185-counting-words-with-a-given-prefix](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/2185-counting-words-with-a-given-prefix/) | Easy |
 | [2206-divide-array-into-equal-pairs](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/2206-divide-array-into-equal-pairs/) | Easy |
 | [2215-find-the-difference-of-two-arrays](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/2215-find-the-difference-of-two-arrays/) | Easy |
+| [2226-maximum-candies-allocated-to-k-children](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/2226-maximum-candies-allocated-to-k-children/) | Medium |
 | [2295-replace-elements-in-an-array](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2302-count-subarrays-with-score-less-than-k](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/2302-count-subarrays-with-score-less-than-k/) | Hard |
 | [2367-number-of-arithmetic-triplets](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/2367-number-of-arithmetic-triplets/) | Easy |
@@ -523,6 +524,7 @@ Python solutions to LeetCode problems for practicing DSA and problem solving.
 | [1539-kth-missing-positive-number](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/1539-kth-missing-positive-number/) | Easy |
 | [1552-magnetic-force-between-two-balls](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/1552-magnetic-force-between-two-balls/) | Medium |
 | [2089-find-target-indices-after-sorting-array](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
+| [2226-maximum-candies-allocated-to-k-children](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/2226-maximum-candies-allocated-to-k-children/) | Medium |
 | [2302-count-subarrays-with-score-less-than-k](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/2302-count-subarrays-with-score-less-than-k/) | Hard |
 | [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/2529-maximum-count-of-positive-integer-and-negative-integer/) | Easy |
 | [2540-minimum-common-value](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/2540-minimum-common-value/) | Easy |
