@@ -81,6 +81,7 @@ Python solutions to LeetCode problems for practicing DSA and problem solving.
 | [1720-decode-xored-array](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/1720-decode-xored-array/) | Easy |
 | [1732-find-the-highest-altitude](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/1732-find-the-highest-altitude/) | Easy |
 | [1816-truncate-sentence](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/1816-truncate-sentence/) | Easy |
+| [1870-minimum-speed-to-arrive-on-time](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/1870-minimum-speed-to-arrive-on-time/) | Medium |
 | [1913-maximum-product-difference-between-two-pairs](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/1913-maximum-product-difference-between-two-pairs/) | Easy |
 | [1920-build-array-from-permutation](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/1920-build-array-from-permutation/) | Easy |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
@@ -524,6 +525,7 @@ Python solutions to LeetCode problems for practicing DSA and problem solving.
 | [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/1482-minimum-number-of-days-to-make-m-bouquets/) | Medium |
 | [1539-kth-missing-positive-number](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/1539-kth-missing-positive-number/) | Easy |
 | [1552-magnetic-force-between-two-balls](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/1552-magnetic-force-between-two-balls/) | Medium |
+| [1870-minimum-speed-to-arrive-on-time](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/1870-minimum-speed-to-arrive-on-time/) | Medium |
 | [2089-find-target-indices-after-sorting-array](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
 | [2226-maximum-candies-allocated-to-k-children](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/2226-maximum-candies-allocated-to-k-children/) | Medium |
 | [2302-count-subarrays-with-score-less-than-k](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/2302-count-subarrays-with-score-less-than-k/) | Hard |
