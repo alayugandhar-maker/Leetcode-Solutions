@@ -103,6 +103,7 @@ Python solutions to LeetCode problems for practicing DSA and problem solving.
 | [2104-sum-of-subarray-ranges](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 | [2161-partition-array-according-to-given-pivot](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/2161-partition-array-according-to-given-pivot/) | Medium |
 | [2185-counting-words-with-a-given-prefix](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/2185-counting-words-with-a-given-prefix/) | Easy |
+| [2187-minimum-time-to-complete-trips](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/2187-minimum-time-to-complete-trips/) | Medium |
 | [2206-divide-array-into-equal-pairs](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/2206-divide-array-into-equal-pairs/) | Easy |
 | [2215-find-the-difference-of-two-arrays](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/2215-find-the-difference-of-two-arrays/) | Easy |
 | [2226-maximum-candies-allocated-to-k-children](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/2226-maximum-candies-allocated-to-k-children/) | Medium |
@@ -536,6 +537,7 @@ Python solutions to LeetCode problems for practicing DSA and problem solving.
 | [1870-minimum-speed-to-arrive-on-time](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/1870-minimum-speed-to-arrive-on-time/) | Medium |
 | [2064-minimized-maximum-of-products-distributed-to-any-store](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/2064-minimized-maximum-of-products-distributed-to-any-store/) | Medium |
 | [2089-find-target-indices-after-sorting-array](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
+| [2187-minimum-time-to-complete-trips](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/2187-minimum-time-to-complete-trips/) | Medium |
 | [2226-maximum-candies-allocated-to-k-children](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/2226-maximum-candies-allocated-to-k-children/) | Medium |
 | [2302-count-subarrays-with-score-less-than-k](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/2302-count-subarrays-with-score-less-than-k/) | Hard |
 | [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/2529-maximum-count-of-positive-integer-and-negative-integer/) | Easy |
