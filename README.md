@@ -156,6 +156,7 @@ Python solutions to LeetCode problems for practicing DSA and problem solving.
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/3736-minimum-moves-to-equal-array-elements-iii/) | Easy |
 | [3745-maximize-expression-of-three-elements](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/3745-maximize-expression-of-three-elements/) | Easy |
 | [3774-absolute-difference-between-maximum-and-minimum-k-elements](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/3774-absolute-difference-between-maximum-and-minimum-k-elements/) | Easy |
+| [3842-toggle-light-bulbs](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/3842-toggle-light-bulbs/) | Easy |
 | [3895-count-digit-appearances](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/3895-count-digit-appearances/) | Medium |
 | [3898-find-the-degree-of-each-vertex](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/3898-find-the-degree-of-each-vertex/) | Easy |
 | [4010-maximize-pair-strength-using-gcd](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/4010-maximize-pair-strength-using-gcd/) | Easy |
@@ -221,6 +222,7 @@ Python solutions to LeetCode problems for practicing DSA and problem solving.
 | [3684-maximize-sum-of-at-most-k-distinct-elements](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/3684-maximize-sum-of-at-most-k-distinct-elements/) | Easy |
 | [3712-sum-of-elements-with-frequency-divisible-by-k](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/3712-sum-of-elements-with-frequency-divisible-by-k/) | Easy |
 | [3760-maximum-substrings-with-distinct-start](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/3760-maximum-substrings-with-distinct-start/) | Medium |
+| [3842-toggle-light-bulbs](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -328,6 +330,7 @@ Python solutions to LeetCode problems for practicing DSA and problem solving.
 | [2974-minimum-number-game](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/2974-minimum-number-game/) | Easy |
 | [3477-fruits-into-baskets-ii](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/3477-fruits-into-baskets-ii/) | Easy |
 | [3498-reverse-degree-of-a-string](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/3498-reverse-degree-of-a-string/) | Easy |
+| [3842-toggle-light-bulbs](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -424,6 +427,7 @@ Python solutions to LeetCode problems for practicing DSA and problem solving.
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 | [3745-maximize-expression-of-three-elements](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/3745-maximize-expression-of-three-elements/) | Easy |
 | [3774-absolute-difference-between-maximum-and-minimum-k-elements](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/3774-absolute-difference-between-maximum-and-minimum-k-elements/) | Easy |
+| [3842-toggle-light-bulbs](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## Counting Sort
 | Problem Name | Difficulty |
 | ------- | ------- |
